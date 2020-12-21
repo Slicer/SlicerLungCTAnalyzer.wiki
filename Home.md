@@ -1,1 +1,2 @@
-Welcome to the SlicerLungCTAnalyzer wiki!
+Welcome to the Lung CT Analyzer wiki!
+
