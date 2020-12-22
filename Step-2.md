@@ -1,3 +1,7 @@
+Youtube video: 
+
+https://youtu.be/U9PUX-jLF0A
+
 Run **Lung CT Segmenter** to create lung masks
 
 *   Select the 'Lung CT Segmenter' extension. It can be found in 3D Slicer under the 'Chest Imaging Platform' category
@@ -29,6 +33,6 @@ Run **Lung CT Segmenter** to create lung masks
 
 ![](https://user-images.githubusercontent.com/18140094/102873303-3fddde00-4441-11eb-8162-3dde95ca6b20.png)
 
-A good mask result looks like this: 
+A good mask result looks like this:
 
 ![](https://user-images.githubusercontent.com/18140094/102873714-c4306100-4441-11eb-9480-692275e672f6.png)
