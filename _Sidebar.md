@@ -1,6 +1,6 @@
 Home
 
-Installation
+[Installation](/Installation)
 
 Lung CT Analyzer
 
