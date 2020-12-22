@@ -28,3 +28,7 @@ Run **Lung CT Segmenter** to create lung masks
     If you get mask leakages please set the maximum value down to -400.
 
 ![](https://user-images.githubusercontent.com/18140094/102873303-3fddde00-4441-11eb-8162-3dde95ca6b20.png)
+
+A good mask result looks like this: 
+
+![](https://user-images.githubusercontent.com/18140094/102873714-c4306100-4441-11eb-9480-692275e672f6.png)
