@@ -2,8 +2,6 @@ Home
 
 Installation
 
-Lung CT Segmenter
-
 Lung CT Analyzer
 
 Step 1
