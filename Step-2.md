@@ -9,7 +9,7 @@ Run **Lung CT Segmenter** to create lung masks
 
 ![](https://user-images.githubusercontent.com/18140094/102871801-2a67b480-443f-11eb-8d74-abe5c9535c3f.png)
 
-*   Follow the instructions on the screen, the manual procedures are simple and straightforward. Go slow. Do not place the markers too fast (use 1 s for each)  
+*   Follow the instructions on the screen, the manual procedures are simple and straightforward. Go slow. Do not place the markers too fast (use 1 s for each)
     *   Place three markers on the right lung, axial view (red slice)
     *   Place three markers on the right lung, coronal view
     *   Place three markers on the left lung axial view (red slice)
@@ -21,4 +21,10 @@ Run **Lung CT Segmenter** to create lung masks
 *   After placing the last mark (Trachea), watch temporary lung masks being created on the display
 *   Place additional markers or delete from present ones if needed
 *   If the temporary masks fit well, press "Apply" and produce permanent mask segmentations.
-*   In noisy or weak datasets you may want to adopt the volmetric threshold range (hidden in "Advanced"). If you get mask leakages please thst the maximum value down to -400.
+
+![](https://user-images.githubusercontent.com/18140094/102873015-d65dcf80-4440-11eb-98c9-ca5faaad3a2e.png)
+
+*   In noisy or weak datasets you may want to adapt the volmetric threshold range (hidden in "Advanced").   
+    If you get mask leakages please set the maximum value down to -400.
+
+![](https://user-images.githubusercontent.com/18140094/102873303-3fddde00-4441-11eb-8162-3dde95ca6b20.png)
