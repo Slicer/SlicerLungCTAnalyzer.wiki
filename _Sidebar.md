@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki)
 
 [Installation](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Installation)
 
