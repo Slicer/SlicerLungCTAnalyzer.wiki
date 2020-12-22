@@ -14,7 +14,14 @@ Step 3: Run **Lung CT Analyzer**
 
 ![](https://user-images.githubusercontent.com/18140094/102875001-83d1e280-4443-11eb-8e8a-4c8683a63ecb.png)
 
-*   Press 'Compute results'  
-     
+*   Press 'Compute results'
 
 ![](https://user-images.githubusercontent.com/18140094/102875240-db704e00-4443-11eb-8154-380dc782c227.png)
+
+*   Press "Show COVID-19 results table" to display an extended results table with COVID-Q
+*   Press "Create PDF report" to produce one if needed. 
+
+![](https://user-images.githubusercontent.com/18140094/102875680-67827580-4444-11eb-9a9a-a4e84d3f285d.png)
+
+*   Press "Show/hide final segments in 2D" to check the correctness of segments. 
+*   Press "Show final segments in 3D" to receive a spacial reconstruction of the final segments. Be patient here - this procedure will take some minutes until complete.
