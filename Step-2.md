@@ -1,8 +1,7 @@
 Run **Lung CT Segmenter** to create lung masks
 
 *   Select the 'Lung CT Segmenter' extension. It can be found in 3D Slicer under the 'Chest Imaging Platform' category
-*   Pick the input volume (required): Select a high resolution lung images series of the presently loaded DICOM CT data set  
-     
+*   Pick the input volume (required): Select a high resolution lung images series of the presently loaded DICOM CT data set
 
 ![](https://user-images.githubusercontent.com/18140094/102871725-0c01b900-443f-11eb-9f37-395f965804ae.png)
 
@@ -10,18 +9,16 @@ Run **Lung CT Segmenter** to create lung masks
 
 ![](https://user-images.githubusercontent.com/18140094/102871801-2a67b480-443f-11eb-8d74-abe5c9535c3f.png)
 
-*   Follow the instructions on the screen, the manual procedures are simple and straightforward
+*   Follow the instructions on the screen, the manual procedures are simple and straightforward. Go slow. Do not place the markers too fast (use 1 s for each)  
     *   Place three markers on the right lung, axial view (red slice)
     *   Place three markers on the right lung, coronal view
     *   Place three markers on the left lung axial view (red slice)
     *   Place three markers on the left lung, coronal view
-    *   Place one marker on the trachea, axial view  
-         
+    *   Place one marker on the trachea, axial view
 
 ![](https://user-images.githubusercontent.com/18140094/102872200-b4178200-443f-11eb-933a-d667decbb65b.png)
 
-*   Watch temporary lung masks being created on the display
-*   Place additional markers if needed
-*   If the temporary masks fit well, press 'Apply" and produce permanent mask segmentations.  
-     
+*   After placing the last mark (Trachea), watch temporary lung masks being created on the display
+*   Place additional markers or delete from present ones if needed
+*   If the temporary masks fit well, press "Apply" and produce permanent mask segmentations.
 *   In noisy or weak datasets you may want to adopt the volmetric threshold range (hidden in "Advanced"). If you get mask leakages please thst the maximum value down to -400.
