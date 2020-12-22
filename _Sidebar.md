@@ -1,6 +1,6 @@
 Home
 
-[Installation](/Installation)
+[Installation](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Installation)
 
 Lung CT Analyzer
 
