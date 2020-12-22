@@ -24,6 +24,6 @@ Step 3: Run **Lung CT Analyzer**
 ![](https://user-images.githubusercontent.com/18140094/102875680-67827580-4444-11eb-9a9a-a4e84d3f285d.png)
 
 *   Press "Show/hide final segments in 2D" to check the correctness of segments.
-*   Press "Show final segments in 3D" to receive a spacial reconstruction of the final segments. Be patient - this procedure will take some minutes to  complete.
+*   Press "Show final segments in 3D" to receive a spacial reconstruction of the final segments. Be patient - this procedure will take some minutes to complete.
 
 ![](https://user-images.githubusercontent.com/18140094/102876609-b8df3480-4445-11eb-9d7a-f58ed09a6861.png)
