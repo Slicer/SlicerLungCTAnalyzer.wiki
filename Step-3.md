@@ -1,3 +1,7 @@
+Youtube Video: 
+
+https://youtu.be/JcgMnDhlknM
+
 Step 3: Run **Lung CT Analyzer**
 
 *   Select the 'Lung CT Analyzer' extension. It can be found in 3D Slicer under the 'Chest Imaging Platform' category
