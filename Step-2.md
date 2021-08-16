@@ -1,4 +1,4 @@
-Youtube video: 
+Youtube video:
 
 https://youtu.be/U9PUX-jLF0A
 
@@ -9,11 +9,12 @@ Run **Lung CT Segmenter** to create lung masks
 
 ![](https://user-images.githubusercontent.com/18140094/102871725-0c01b900-443f-11eb-9f37-395f965804ae.png)
 
-*   Press the "Start" button
+*   If you want to use the last markups you have created with LungCTSegmenter consider just pressing the "l" (L key, small letter) on the keyboard. This creates the  "R", "L" and "T" markups with the ones you have used during your last "Lung CT Segmenter" session.  
+*   Otherwise: Press the "Start" button
 
 ![](https://user-images.githubusercontent.com/18140094/102871801-2a67b480-443f-11eb-8d74-abe5c9535c3f.png)
 
-*   Follow the instructions on the screen, the manual procedures are simple and straightforward. Go slow. Do not place the markers too fast (use 1 s for each)
+*   Follow the instructions on the screen, the manual procedures are simple and straightforward.
     *   Place three markers on the right lung, axial view (red slice)
     *   Place three markers on the right lung, coronal view
     *   Place three markers on the left lung axial view (red slice)
