@@ -9,7 +9,7 @@ Run **Lung CT Segmenter** to create lung masks
 
 ![](https://user-images.githubusercontent.com/18140094/102871725-0c01b900-443f-11eb-9f37-395f965804ae.png)
 
-*   If you want to use the last markups you have created with LungCTSegmenter consider just pressing the "l" (L key, small letter) shortcut on the keyboard. This creates the necessary "R", "L", and "T" markups with the ones you have used during your last "Lung CT Segmenter" session.
+*   If you want to use the last markups you have created with LungCTSegmenter consider just pressing the "l" (L key, small letter) shortcut on the keyboard. This creates the necessary "R", "L", and "T" markups instantly with the ones you have used during your last "Lung CT Segmenter" session.
 *   Otherwise: Press the "Start" button
 
 ![](https://user-images.githubusercontent.com/18140094/102871801-2a67b480-443f-11eb-8d74-abe5c9535c3f.png)
