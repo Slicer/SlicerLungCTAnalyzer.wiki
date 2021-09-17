@@ -30,7 +30,7 @@ Run **Lung CT Segmenter** to create lung masks
 ![](https://user-images.githubusercontent.com/18140094/102873015-d65dcf80-4440-11eb-98c9-ca5faaad3a2e.png)
 
 *   In noisy or weak datasets you may want to adapt the volumetric threshold range (hidden in "Advanced").   
-    If you get mask leakages please set the maximum value down to -400. Press "Update". 
+    If you get mask leakages please set the maximum value down to -400. Press "Update".
 
 ![](https://user-images.githubusercontent.com/18140094/102873303-3fddde00-4441-11eb-8162-3dde95ca6b20.png)
 
