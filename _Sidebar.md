@@ -10,6 +10,6 @@ Lung CT Analyzer
 
 Use cases
 
-*   [How to describe this technique in a paper's method section](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/describemethod) 
+*   [How to describe this technique in a paper's method section](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/describemethod)
 
 [Update](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Update)
