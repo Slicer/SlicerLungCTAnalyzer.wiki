@@ -11,5 +11,6 @@ Lung CT Analyzer
 Use cases
 
 *   [How to describe this technique in a paper's method section](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Methods)
+*   How to specify ranges
 
 [Update](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Update)
