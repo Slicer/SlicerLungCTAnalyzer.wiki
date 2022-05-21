@@ -1,6 +1,6 @@
 Checking the appropriate checkbox in LungCtSegmenter will use the Segment Editor´s "Local Threshold" effect to produce an airway segmentation.
 
-image
+![image](https://user-images.githubusercontent.com/18140094/169655581-9a6160b8-e61b-4eb3-aa86-c78bde152c21.png)
 
 Select the detail level from the drop-down menu.
 
