@@ -7,7 +7,7 @@ This is a 3D Slicer extension that needs to be manually installed. It's an easy 
 *   Search and install the extension described here: "Lung CT Analyzer"
 *   Restart 3D Slicer
 
-Machine learning lung and lob segmentation require the installation of Pytorch with 3D Slicer. 
+If you plan to use the experimental AI lung and lobe segmentation, the installation of Pytorch with 3D Slicer will be required. 
 The [SlicerPyTorch](https://github.com/fepegar/SlicerPyTorch) extension can be used for this task. 
 
   
