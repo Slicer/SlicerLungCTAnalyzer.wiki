@@ -1,0 +1,1 @@
+This page describes how to use experimental AI ([lungmask](https://github.com/JoHof/lungmask),with permission) for lung and lobe segmentation. 
