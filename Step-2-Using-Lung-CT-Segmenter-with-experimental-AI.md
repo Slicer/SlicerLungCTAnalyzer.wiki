@@ -10,7 +10,7 @@ Select "experimental AI" and choose "lungsegmenter" from the drop down box:
 
 ![image](https://user-images.githubusercontent.com/18140094/189734994-6a4fb014-0670-4653-8e3c-8e70ced2eb8d.png)
 
-Place one single markup in the trachea (nor really needed for AI) and press "Applay. Within 30 s you will see the lung lobe segmentation in the 3D view. 
+Place one single markup in the trachea (nor really needed for AI) and press "Apply". Within 30 s you will see the lung lobe segmentation in the 3D view. 
 
 Totalsegmentator
 
