@@ -1,4 +1,4 @@
-This page describes how to use ([lungmask](https://github.com/JoHof/lungmask) or TotalSegmentator for lung and lobe segmentation. 
+This page describes how to use [lungmask](https://github.com/JoHof/lungmask) or [TotalSegmentator](https://github.com/wasserth/totalsegmentator) for lung and lobe segmentation. 
 
 lungmask
 
@@ -14,8 +14,36 @@ Within 30 s you will see the lung lobe segmentation in the 3D view.
 
 Totalsegmentator
 
-Using "TotalSegmenator" is a bit more complicated, processing will take 3-4 minutes but the results are very excellent. 104 organ classes will be segmented for you. Lobes are 
- 
+Installing "TotalSegmenator" is a bit more complicated, processing will take 3-4 minutes but the results are excellent. 104 organ classes will be segmented for you. Lobes are of very good quality.
+For using TotalSegmentator you will have to install the program not only in 3D Slicer but also in your local Python installation. 
+Open a command shell and type
+
+````
+pip install TotalSegmentator
+```` 
+
+Windows users will have to apply a certain fix to modify their nnunet installation by replacing a line of code in a Python file (as of September 2022): 
+
+File: 
+C:\Users\rudol\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\nnunet\inference\predict.py
+
+Change the line: 
+````
+from multiprocessing import Process, Queue
+````
+to
+````
+if 'win' in sys.platform:
+    #fix for windows platform
+    import pathos
+    Process = pathos.helpers.mp.Process
+    Queue = pathos.helpers.mp.Queue
+else:
+    from multiprocessing import Process, Queue
+````
+
+
+
 
 
 T
