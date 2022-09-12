@@ -10,7 +10,7 @@ Select "experimental AI" and choose "lungsegmenter" from the drop down box:
 
 ![image](https://user-images.githubusercontent.com/18140094/189734994-6a4fb014-0670-4653-8e3c-8e70ced2eb8d.png)
 
-Within 30 s you will see the lung lobe segmentation in the 3D view. 
+Place one single markup in the trachea (nor really needed for AI) and press "Applay. Within 30 s you will see the lung lobe segmentation in the 3D view. 
 
 Totalsegmentator
 
@@ -41,9 +41,8 @@ if 'win' in sys.platform:
 else:
     from multiprocessing import Process, Queue
 ````
+Then load your CT data in Slicer, call the Lung CT Segmenter extension and select "experimental AI" and "TotalSegmentator". 
+
+![image](https://user-images.githubusercontent.com/18140094/189738617-e30e329c-071c-48e7-b2aa-2db3efd55e79.png)
 
 
-
-
-
-T
