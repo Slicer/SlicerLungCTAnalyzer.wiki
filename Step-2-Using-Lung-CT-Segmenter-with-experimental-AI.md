@@ -58,7 +58,7 @@ In addition, in the Lung CT Segmenter, all TotalSegmentator organ classes are co
 
 
 
-The Lung CT Segmenter will provide all those TotalSegmenter classes in non-lung CTs too. 
+The Lung CT Segmenter will provide all TotalSegmenter classes in non-lung CTs too. 
   
 
 
