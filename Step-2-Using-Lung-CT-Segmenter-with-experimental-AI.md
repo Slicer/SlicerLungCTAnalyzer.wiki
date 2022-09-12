@@ -14,7 +14,7 @@ Select "experimental AI" and choose "lungsegmenter" from the drop down box:
 
 Place one single markup in the trachea (nor really needed for AI) and press "Apply". Within 30 s you will see the lung lobe segmentation in the 3D view. 
 
-## Totalsegmentator
+## TotalSegmentator
 
 Installing "TotalSegmenator" is a bit more complicated, processing will take 3-4 minutes but the results are excellent. 104 organ classes will be segmented for you. Lobes are of very good quality.
 For using TotalSegmentator you will have to install the program not only in 3D Slicer but also in your local Python installation. 
