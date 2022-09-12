@@ -7,7 +7,7 @@ You will need a relatively strong computer with a medium to high end Nvidia GPU 
 Using "lungmask" is relatively straightforward: 
 
 Make sure you have installed Pytorch with 3D Slicer. There is an extension that can do that for you. 
-Then load your lung CT in SLicer and run the Lung CT Segmenter. 
+Then load your lung CT in Slicer and run the Lung CT Segmenter. 
 Select "experimental AI" and choose "lungsegmenter" from the drop down box:
 
 ![image](https://user-images.githubusercontent.com/18140094/189734994-6a4fb014-0670-4653-8e3c-8e70ced2eb8d.png)
