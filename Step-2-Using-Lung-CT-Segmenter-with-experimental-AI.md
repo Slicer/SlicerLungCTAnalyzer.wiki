@@ -51,10 +51,11 @@ Place one tracheal markup when instructed (not really needed for AI) and press "
 
 
 You will receive very good lung lobes, trachea, a pulmonary artery, and the left atrium of the heart. 
-In addition, all TotalSegmentator organ classes are converted to a reference segmentation with correctly named segments. 
+In addition, in the Lung CT Segmenter, all TotalSegmentator organ classes are converted to a reference segmentation with correctly named segments. 
 
 
-![image](https://user-images.githubusercontent.com/18140094/189739816-06b1cb96-77ca-4dd3-8194-ee779d983198.png)
+![image](https://user-images.githubusercontent.com/18140094/189741709-35cd0a2f-0c13-413c-b2bc-bc1ed847746c.png)
+
 
 
 The "lung segmentation" will provide all those classes in non-lung CTs too. 
