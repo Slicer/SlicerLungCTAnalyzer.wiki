@@ -1,6 +1,8 @@
 This page describes how to use [lungmask](https://github.com/JoHof/lungmask) or [TotalSegmentator](https://github.com/wasserth/totalsegmentator) for lung and lobe segmentation. 
+You will need a relatively strong computer with a medium to high end Nvidia GPU (RTX 1060 +, 6+ GB graphics memory) and CUDA enabled. You should install Pytorch in 3D Slicer and can use the [SlicerPytorch](https://github.com/fepegar/SlicerPyTorch) extension to do that.  
 
-lungmask
+
+## lungmask
 
 Using "lungmask" is relatively straightforward: 
 
@@ -12,7 +14,7 @@ Select "experimental AI" and choose "lungsegmenter" from the drop down box:
 
 Place one single markup in the trachea (nor really needed for AI) and press "Apply". Within 30 s you will see the lung lobe segmentation in the 3D view. 
 
-Totalsegmentator
+## Totalsegmentator
 
 Installing "TotalSegmenator" is a bit more complicated, processing will take 3-4 minutes but the results are excellent. 104 organ classes will be segmented for you. Lobes are of very good quality.
 For using TotalSegmentator you will have to install the program not only in 3D Slicer but also in your local Python installation. 
