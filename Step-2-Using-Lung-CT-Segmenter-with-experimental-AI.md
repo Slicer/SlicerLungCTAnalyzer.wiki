@@ -21,7 +21,7 @@ For using TotalSegmentator you will have to install the program not only in 3D S
 Open a command shell and type
 
 ````
-pip install TotalSegmentator
+pip install git+https://github.com/wasserth/TotalSegmentator.git
 ```` 
 
 Windows users will have to apply a certain fix to modify their nnunet installation by replacing a line of code in a Python file (as of September 2022): 
