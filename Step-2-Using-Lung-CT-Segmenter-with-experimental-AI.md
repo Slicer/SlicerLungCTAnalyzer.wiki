@@ -44,7 +44,7 @@ else:
     from multiprocessing import Process, Queue
 ````
 Then load your CT data in Slicer, call the Lung CT Segmenter extension and select "experimental AI" and "TotalSegmentator". 
-Place one tracheal markup when instructed (not really needed for AI) and press "Apply". Be patient and watch the Python console for progress or error messages. 
+Place one tracheal markup when instructed (not really needed for AI) and press "Apply". Be patient and watch Slicers´ Python Interactor for progress or error messages. 
 
 
 ![image](https://user-images.githubusercontent.com/18140094/189738617-e30e329c-071c-48e7-b2aa-2db3efd55e79.png)
