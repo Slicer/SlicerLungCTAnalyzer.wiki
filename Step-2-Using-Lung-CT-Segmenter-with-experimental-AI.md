@@ -16,7 +16,7 @@ Place one single markup in the trachea (nor really needed for AI) and press "App
 
 ## TotalSegmentator
 
-Installing "TotalSegmenator" is a bit more complicated, processing will take 3-4 minutes but the results are excellent. 104 organ classes will be segmented for you. Lobes are of very good quality.
+Installing "TotalSegmenator" is a bit more complicated, processing will take 3-4 minutes, but the results are excellent. 104+ organ classes will be segmented. Lobes are of very good quality.
 For using TotalSegmentator you will have to install the program not only in 3D Slicer but also in your local Python installation. 
 Open a command shell and type:
 
@@ -49,7 +49,7 @@ else:
     from multiprocessing import Process, Queue
 ````
 Then load your CT data in Slicer, call the Lung CT Segmenter extension and select "experimental AI" and "TotalSegmentator". 
-Place one tracheal markup when instructed (not really needed for AI) and press "Apply". Be patient and watch Slicers´ Python Interactor for progress or error messages. 
+Place one tracheal markup when instructed (not really needed for AI) and press "Apply". Be patient and watch Slicers´ 'Python Interactor' for progress or error messages. 
 
 
 ![image](https://user-images.githubusercontent.com/18140094/189738617-e30e329c-071c-48e7-b2aa-2db3efd55e79.png)
