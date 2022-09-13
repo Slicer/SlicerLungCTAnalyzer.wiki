@@ -18,8 +18,12 @@ Place one single markup in the trachea (nor really needed for AI) and press "App
 
 Installing "TotalSegmenator" is a bit more complicated, processing will take 3-4 minutes but the results are excellent. 104 organ classes will be segmented for you. Lobes are of very good quality.
 For using TotalSegmentator you will have to install the program not only in 3D Slicer but also in your local Python installation. 
-Open a command shell and type
-
+Open a command shell and type:
+(in case you had installed TotalSegmentator previously)
+````
+pip uninstall TotalSegmentator
+```` 
+then
 ````
 pip install git+https://github.com/wasserth/TotalSegmentator.git
 ```` 
