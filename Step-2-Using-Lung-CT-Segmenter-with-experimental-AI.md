@@ -8,11 +8,12 @@ Using "lungmask" is relatively straightforward:
 
 Make sure you have installed Pytorch with 3D Slicer. There is an extension that can do that for you. 
 Then load your lung CT in Slicer and run the Lung CT Segmenter. 
-Select "experimental AI" and choose "lungsegmenter" from the drop down box:
+Select "experimental AI" and choose one of the "lungsegmenter" options from the drop down box:
 
-![image](https://user-images.githubusercontent.com/18140094/189734994-6a4fb014-0670-4653-8e3c-8e70ced2eb8d.png)
+![image](https://user-images.githubusercontent.com/18140094/195989616-b58c0ef6-014f-4685-bf55-0800b1084e3c.png)
 
-Place one single markup in the trachea (nor really needed for AI) and press "Apply". Within 30 s you will see the lung lobe segmentation in the 3D view. 
+
+Within 30 s you will see the lung lobe segmentation in the 3D view. 
 
 ## TotalSegmentator
 
