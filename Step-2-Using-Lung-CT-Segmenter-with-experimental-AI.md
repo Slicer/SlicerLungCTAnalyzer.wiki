@@ -12,8 +12,15 @@ Select "experimental AI" and choose one of the "lungmask" options from the drop 
 
 ![image](https://user-images.githubusercontent.com/18140094/195989616-b58c0ef6-014f-4685-bf55-0800b1084e3c.png)
 
+lungmask R231: right and left lung
+lungmask LTRCLobes: lobe segmentation, model trained with LTRC dataset
+lungmask LTRCLobes_R231: lobe segmentation, fusion
+lungmask R231CovidWeb: right and lung segmentation trained with additional COVID data
 
-Within 30 s you will see the lung lobe segmentation in the 3D view. 
+The segmentatioons will take about 30 s to run. 
+ 
+## Monailabel
+
 
 ## TotalSegmentator
 
