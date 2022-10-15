@@ -1,5 +1,6 @@
-This page describes how to use [lungmask](https://github.com/JoHof/lungmask) or [TotalSegmentator](https://github.com/wasserth/totalsegmentator) for lung and lobe segmentation. 
+This page describes how to use the excellent external packages [lungmask](https://github.com/JoHof/lungmask), [MONAILabel](https://github.com/Project-MONAI/MONAILabel) or [TotalSegmentator](https://github.com/wasserth/totalsegmentator) from within Lung CT Segmenter.    
 You will need a relatively strong computer with a medium to high end Nvidia GPU (RTX 1060 +, 6+ GB graphics memory) and CUDA enabled. You should install Pytorch in 3D Slicer and can use the [SlicerPytorch](https://github.com/fepegar/SlicerPyTorch) extension to do that.  
+If nothing else apart from "use experimental AI" is selected, the segmentation will begin immediately after pressing the "Start" button. 
 
 
 ## lungmask
