@@ -21,7 +21,7 @@ Details see [here](https://github.com/JoHof/lungmask). The segmentations will ta
  
 ## MONAILabel
 
-Will connect to a MONAILabel lung_segmentation server running on the same machine and perform inference with the currently selected input dataset.  
+Will connect to a MONAILabel segmentation_lung server on http://127.0.0.1:8000/ and perform inference with the currently selected input volume.  
 
 ## TotalSegmentator
 
