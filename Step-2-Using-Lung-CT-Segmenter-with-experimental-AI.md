@@ -8,7 +8,7 @@ Using "lungmask" is relatively straightforward:
 
 Make sure you have installed Pytorch with 3D Slicer. There is an extension that can do that for you. 
 Then load your lung CT in Slicer and run the Lung CT Segmenter. 
-Select "experimental AI" and choose one of the "lungsegmenter" options from the drop down box:
+Select "experimental AI" and choose one of the "lungmask" options from the drop down box:
 
 ![image](https://user-images.githubusercontent.com/18140094/195989616-b58c0ef6-014f-4685-bf55-0800b1084e3c.png)
 
