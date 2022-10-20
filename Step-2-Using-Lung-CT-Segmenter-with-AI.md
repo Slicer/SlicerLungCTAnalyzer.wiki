@@ -27,7 +27,7 @@ Will connect to a MONAILabel segmentation_lung server on http://127.0.0.1:8000/ 
 
 ## TotalSegmentator
 
-Installing "TotalSegmenator" is a bit more complicated, processing will take 3-4 minutes, but the results are excellent. 104+ organ classes will be segmented. Lobes are of very good quality.
+Installing "TotalSegmenator" is a bit more complicated, processing will take 3-4 minutes, results are excellent. 104+ organ classes will be segmented. Lobes are of very good quality.
 For using TotalSegmentator you will have to install the program not only in 3D Slicer but also in your local Python installation. 
 Open a command shell and type:
 
@@ -66,7 +66,6 @@ Place one tracheal markup when instructed (not really needed for AI) and press "
 ![image](https://user-images.githubusercontent.com/18140094/189738617-e30e329c-071c-48e7-b2aa-2db3efd55e79.png)
 
 
-You will receive very good lung lobes, trachea, a pulmonary artery, and the left atrium of the heart. 
 In addition, in the Lung CT Segmenter, all TotalSegmentator organ classes are converted to a reference segmentation with correctly named segments. 
 
 
@@ -74,7 +73,7 @@ In addition, in the Lung CT Segmenter, all TotalSegmentator organ classes are co
 
 
 
-The Lung CT Segmenter will provide all TotalSegmenter classes in non-lung CTs too. 
+Lung CT Segmenter will provide all TotalSegmenter classes in all CT volumes, they do not need to be lung CT. 
   
 
 
