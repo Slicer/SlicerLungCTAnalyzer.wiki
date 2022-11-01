@@ -51,6 +51,7 @@ from multiprocessing import Process, Queue
 ````
 to
 ````
+import sys
 if 'win' in sys.platform:
     #fix for windows platform
     import pathos
