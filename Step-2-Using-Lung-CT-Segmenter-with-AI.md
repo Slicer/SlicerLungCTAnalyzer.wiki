@@ -27,7 +27,7 @@ Will connect to a MONAILabel segmentation_lung server on http://127.0.0.1:8000/ 
 
 ## TotalSegmentator
 
-Installing "TotalSegmenator" is more complicated, processing will take 3-4 minutes, and >104 organ classes will be segmented. Lobes are of very good quality. TotalsSegmentator has rather high **GPU memory** requirements if used with thin-sliced CT (12-16 GB). 
+Installing "TotalSegmenator" is more complicated, processing will take 3-4 minutes, and >104 organ classes will be segmented. Lobes are of very good quality. TotalSegmentator has rather high **GPU memory** requirements if used with thin-sliced CT (12-16 GB). 
 For using TotalSegmentator you will have to install the program not only in 3D Slicer but also in your local Python installation. 
 Open a command shell and type:
 
