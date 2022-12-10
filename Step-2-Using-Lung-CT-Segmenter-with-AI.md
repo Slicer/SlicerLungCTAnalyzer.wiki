@@ -32,6 +32,13 @@ Will connect to a MONAILabel segmentation_lung server on http://127.0.0.1:8000/ 
 Using "TotalSegmenator" within 3D Slicer is now easy with the [TotalSegmentator 3D Slicer extension](https://github.com/lassoan/SlicerTotalSegmentator).
 Please install and always update this extension beforehand. 
 
+Load your CT data in Slicer, select the Lung CT Segmenter extension, "experimental AI" and well as "TotalSegmentator". 
+Place one tracheal markup when instructed (not really needed for AI) and press "Apply". Be patient and watch Slicers´ 'Python Interactor' for progress or error messages. 
+
+
+![image](https://user-images.githubusercontent.com/18140094/189738617-e30e329c-071c-48e7-b2aa-2db3efd55e79.png)
+
+
 You can also run TotalSegmentator independently of 3D Slicer from the command line. 
 
 Open a command shell and type:
@@ -65,21 +72,7 @@ if 'win' in sys.platform:
 else:
     from multiprocessing import Process, Queue
 ````
-Then load your CT data in Slicer, call the Lung CT Segmenter extension and select "experimental AI" and "TotalSegmentator". 
-Place one tracheal markup when instructed (not really needed for AI) and press "Apply". Be patient and watch Slicers´ 'Python Interactor' for progress or error messages. 
 
-
-![image](https://user-images.githubusercontent.com/18140094/189738617-e30e329c-071c-48e7-b2aa-2db3efd55e79.png)
-
-
-In addition, in the Lung CT Segmenter, all TotalSegmentator organ classes are converted to a reference segmentation with correctly named segments. 
-
-
-![image](https://user-images.githubusercontent.com/18140094/189741709-35cd0a2f-0c13-413c-b2bc-bc1ed847746c.png)
-
-
-
-Lung CT Segmenter will provide all TotalSegmenter classes in all CT volumes, they do not need to be lung CT. 
   
 
 
