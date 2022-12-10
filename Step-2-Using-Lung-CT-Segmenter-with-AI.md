@@ -27,8 +27,13 @@ Will connect to a MONAILabel segmentation_lung server on http://127.0.0.1:8000/ 
 
 ## TotalSegmentator
 
-Installing "TotalSegmenator" is more complicated, processing will take 3-4 minutes, and >104 organ classes will be segmented. Lobes are of very good quality. TotalSegmentator has rather high **GPU memory** requirements if used with thin-sliced CT (12-16 GB). 
-For using TotalSegmentator you will have to install the program not only in 3D Slicer but also in your local Python installation. 
+[TotalSegmentator](https://github.com/wasserth/TotalSegmentator) is a nnU-Net-based AI tool for the segmentation of 104 classes in CT images.
+
+Using "TotalSegmenator" within 3D Slicer is now easy with the [TotalSegmentator 3D Slicer extension](https://github.com/lassoan/SlicerTotalSegmentator).
+Please install and always update this extension beforehand. 
+
+You can also run TotalSegmentator independently of 3D Slicer from the command line. 
+
 Open a command shell and type:
 
 (in case you had installed TotalSegmentator previously)
@@ -40,7 +45,7 @@ then
 pip install git+https://github.com/wasserth/TotalSegmentator.git
 ```` 
 
-Windows users will have to apply a certain fix to modify their nnunet installation by replacing a line of code in a Python file (as of September 2022): 
+Windows users will have to apply a certain fix to modify their nnU-Net installation by replacing a line of code in a Python file (as of September 2022): 
 
 File: 
 C:\Users\yourname\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\nnunet\inference\predict.py
