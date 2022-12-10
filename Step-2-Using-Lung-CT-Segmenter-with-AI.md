@@ -29,7 +29,7 @@ Will connect to a MONAILabel segmentation_lung server on http://127.0.0.1:8000/ 
 
 [TotalSegmentator](https://github.com/wasserth/TotalSegmentator) is a nnU-Net-based AI tool for the segmentation of 104 classes in CT images.
 
-Using "TotalSegmentaator" within 3D Slicer is now easy with the [TotalSegmentator 3D Slicer extension](https://github.com/lassoan/SlicerTotalSegmentator).
+Using "TotalSegmentator" within 3D Slicer is now easy with the [TotalSegmentator 3D Slicer extension](https://github.com/lassoan/SlicerTotalSegmentator).
 Please install and always update this extension. 
 
 Load your CT data in Slicer, select the Lung CT Segmenter extension, "experimental AI" and well as "TotalSegmentator". 
