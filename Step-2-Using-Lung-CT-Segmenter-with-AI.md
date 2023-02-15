@@ -8,9 +8,9 @@ General remark: If nothing else apart from "use experimental AI" is selected, th
 
 Using "lungmask" is relatively straightforward: 
 
-Make sure you have installed Pytorch with 3D Slicer. There is an extension that can do that for you. 
+Make sure you have installed Pytorch with 3D Slicer with [SlicerPytorch](https://github.com/fepegar/SlicerPyTorch). 
 Then load your lung CT in Slicer and run the Lung CT Segmenter. 
-Select "experimental AI" and choose one of the "lungmask" options from the drop down box:
+Select "use AI" and choose one of the "lungmask" options from the drop down box:
 
 ![image](https://user-images.githubusercontent.com/18140094/195989616-b58c0ef6-014f-4685-bf55-0800b1084e3c.png)
 
@@ -29,53 +29,13 @@ Will connect to a MONAILabel segmentation_lung server on http://127.0.0.1:8000/ 
 
 [TotalSegmentator](https://github.com/wasserth/TotalSegmentator) is a nnU-Net-based AI tool for the segmentation of 104 classes in CT images.
 
-Using "TotalSegmentator" within 3D Slicer is now easy with the [TotalSegmentator 3D Slicer extension](https://github.com/lassoan/SlicerTotalSegmentator).
-Please install and always update this extension. 
+Using "TotalSegmentator" within 3D Slicer is realized via the [TotalSegmentator 3D Slicer extension](https://github.com/lassoan/SlicerTotalSegmentator).
+Please make sure the extension is installed and keep it updated.  
 
-Load your CT data in Slicer, select the Lung CT Segmenter extension, "experimental AI" and well as "TotalSegmentator". 
-Place one tracheal markup when instructed (not really needed for AI) and press "Apply". Be patient and watch Slicers´ 'Python Interactor' for progress or error messages. 
+Load your CT data in Slicer, select the Lung CT Segmenter extension, "use AI" and one of the "TotalSegmentator" options. 
+Press "Apply". Be patient, the process may take up to 5 minutes depending on the option selected.  
 
 
 ![image](https://user-images.githubusercontent.com/18140094/189738617-e30e329c-071c-48e7-b2aa-2db3efd55e79.png)
 
-
-You can also run TotalSegmentator independently of 3D Slicer from the command line. 
-
-Open a command shell and type:
-
-(in case you had installed TotalSegmentator previously)
-````
-pip uninstall TotalSegmentator
-```` 
-then
-````
-pip install git+https://github.com/wasserth/TotalSegmentator.git
-```` 
-
-Windows users will have to apply a certain fix to modify their nnU-Net installation by replacing a line of code in a Python file (as of September 2022): 
-
-File: 
-C:\Users\yourname\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\nnunet\inference\predict.py
-
-Change the line: 
-````
-from multiprocessing import Process, Queue
-````
-to
-````
-import sys
-if 'win' in sys.platform:
-    #fix for windows platform
-    import pathos
-    Process = pathos.helpers.mp.Process
-    Queue = pathos.helpers.mp.Queue
-else:
-    from multiprocessing import Process, Queue
-````
-
-  
-
-
-
-
-
+You can also run TotalSegmentator independently of 3D Slicer from the command line.
