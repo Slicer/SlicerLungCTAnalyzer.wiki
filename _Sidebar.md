@@ -14,6 +14,5 @@ Use cases
 
 *   [How to describe this technique in a paper's method section](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Methods)
 *   [How to specify ranges](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Ranges)
-*   [Current workflow](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Current-Workflow)
 
 [Update](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Update)
