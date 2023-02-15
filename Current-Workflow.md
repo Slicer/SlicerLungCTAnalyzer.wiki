@@ -2,7 +2,7 @@ The surgical planning workflow for the lungs has improved a lot but is still int
 
 Due to the variable anatomy of lung vessels and bronchi, we need to do planning sessions of around 30 min for each case realistically.
 
-Some of the workflows are included [here](https://discourse.slicer.org/t/vascular-supply-of-a-solid-organ/25179), and Eserval Rocha Jun. from Brazil is on the same track.
+Some of the workflows are included [here](https://discourse.slicer.org/t/vascular-supply-of-a-solid-organ/25179). 
 
 The current workflow is (2/14/2023):
 
