@@ -6,7 +6,7 @@ Lung CT Analyzer
 
 *   [Step 1: Start 3D Slicer](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Step-1)
 *   [Step 2: Run Lung CT Segmenter](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Step-2)
-*   [Step 2: Option: Run Lung CT Segmenter with AI](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Step-2-Using-Lung-CT-Segmenter-with-AI-tools)
+*   [Step 2: Option: Run Lung CT Segmenter with AI tools](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Step-2-Using-Lung-CT-Segmenter-with-AI-tools)
 *   [Step 2: Option: add an airway segmentation](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Step-2:-Optionally-add-an-airway-segmentation)
 *   [Step 3: Run Lung CT Analyzer](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Step-3)
 
