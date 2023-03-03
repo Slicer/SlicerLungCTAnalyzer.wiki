@@ -18,9 +18,12 @@ All CT input files present in the input directory subfolders will be processed o
 * Execution times will be measured.
 
 3D Slicer will be not responsive until the operation has finished.  
-
+ 
 ![image](https://user-images.githubusercontent.com/18140094/222661020-cff34fb9-0074-4149-88b4-56d58cd6fbad.png)
 
+Progress can be monitored in the Python Console or the Status Message region:
+
+![image](https://user-images.githubusercontent.com/18140094/222668682-84fb150d-55f9-4d6b-9028-2591df31dcd9.png)
 
 The structure of the input folder should contain one immediate subdirectory for each dataset. 
 In each subdirectory, either a "CT.nrrd" file or a "ct.nii.gz" file must be present. CT input files that are placed into the input folder directly (without subdirectories) will be ignored. 
