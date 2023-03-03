@@ -1,15 +1,19 @@
-Use Lung CT Segmenter's batch processing function to initiate sequential lung segmentation with the following workflow:
+Use Lung CT Segmenter's batch processing function to initiate easy sequential lung segmentation with a few mouseclicks and the following workflow:
 
-Check "use AI" and select an appropriate AI engine
-Uncheck "Airway segmentation", as it would need manual input
-Select the input folder
-Select the output folder
-Enable "Test run" if required, disable "Test run" if all input subfolders should be processed (may take a long time)
+* Check "use AI" and select an appropriate AI engine
+* Uncheck "Airway segmentation", as it would need manual input
+* Select the input folder
+* Select the output folder
+* Enable "Test run" if required, disable "Test run" if all input subfolders should be processed (may take a long time)
+* Select "Input is NIFTI" as required
+* Press "Batch process"
   
 
 ![image](https://user-images.githubusercontent.com/18140094/222661020-cff34fb9-0074-4149-88b4-56d58cd6fbad.png)
 
 
-Typical input folder: 
+The structure of the input folder should contain an immediate subdirectory for each dataset. 
+In the subdirectory, either a "CT.nrrd" file or a ct.nii.gz" file must be present. Input files must be placed in subdirectories only and not into the input folder directly. 
+ 
 
 ![image](https://user-images.githubusercontent.com/18140094/222660507-8b6c577c-2af5-4b97-8c05-1c1dc6963b7e.png)
