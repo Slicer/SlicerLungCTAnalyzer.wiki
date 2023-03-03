@@ -8,7 +8,16 @@ Use Lung CT Segmenter's batch processing function for easy sequential lung segme
 * Disable "Testmode" if all subfolders of the input directory should be processed (this may take a long time)
 * Select "Input is NIFTI" if required. In this case, NIFTI output will be generated. 
 * Press "Batch process"
-  
+
+All CT input files present in the input directory subfolders will be processed one by one. In "Testmode", only three datasets will be processed. 
+
+* Current scene will be closed
+* Next CT dataset will be loaded 
+* Lung segmentation will be performed
+* Segmentation results will be saved to the output folder
+* Execution times will be measured.
+
+3D Slicer will be not responsive until the operation has finished.  
 
 ![image](https://user-images.githubusercontent.com/18140094/222661020-cff34fb9-0074-4149-88b4-56d58cd6fbad.png)
 
