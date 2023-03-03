@@ -18,4 +18,9 @@ In each subdirectory, either a "CT.nrrd" file or a "ct.nii.gz" file must be pres
  
 ![image](https://user-images.githubusercontent.com/18140094/222660507-8b6c577c-2af5-4b97-8c05-1c1dc6963b7e.png)
 
-The name of each subdirectory will be mirrored to the output folder during processing.
+The name of each subdirectory will be mirrored to the output folder during processing. 
+
+The content of an output subfolder of the output folder could look like this: 
+
+![image](https://user-images.githubusercontent.com/18140094/222664912-867fd645-cec2-4dc0-80fe-66095adf2343.png)
+
