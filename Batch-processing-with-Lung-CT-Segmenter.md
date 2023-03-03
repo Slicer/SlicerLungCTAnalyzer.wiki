@@ -4,8 +4,9 @@ Use Lung CT Segmenter's batch processing function to initiate easy sequential lu
 * Uncheck "Airway segmentation", as it would need manual input
 * Select the input folder
 * Select the output folder
-* Enable "Test run" if required, disable "Test run" if all input subfolders should be processed (may take a long time)
-* Select "Input is NIFTI" as required
+* Enable "Testmode" if required
+* Disable "Testmode" if all subfolders of the input directory should be processed (this may take a long time)
+* Select "Input is NIFTI" if required. In this case, NIFTI output will be generated. 
 * Press "Batch process"
   
 
