@@ -20,7 +20,7 @@ All CT input files present in the input directory subfolders will be processed o
 3D Slicer will be not responsive until the operation has finished.
 If you need to cancel the process please press the cancel button a few times.   
  
-![image](https://user-images.githubusercontent.com/18140094/222661020-cff34fb9-0074-4149-88b4-56d58cd6fbad.png)
+![image](https://user-images.githubusercontent.com/18140094/222673105-2ebbee46-b042-4d69-8793-a87eda6888c0.png)
 
 Progress can be monitored in the Python Console or the Status Message region:
 
