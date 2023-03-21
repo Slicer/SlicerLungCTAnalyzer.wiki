@@ -21,12 +21,12 @@ All datasets below the input folder will be analyzed with identical thresholds.
 All CT input files present in the input directory subfolders will be processed one by one. In "Testmode", only three datasets will be processed. 
 
 * Current scene will be closed
-* Next MRB file with CT dataset and Lung Segmentation will be loaded 
+* The next MRB file with an CT dataset and Lung Segmentation will be loaded 
 * Lung analysis will be performed
-* Results will be saved to the output folder (MRB [optional] and/or CSV files)
+* Results will be saved to the output folder (MRB [optional] and CSV files)
 * Execution times will be measured.
 
-3D Slicer will be not responsive until batch processing has finished.
+3D Slicer will be not responsive until batch processing has finished, which may take hours. 
 If you need to cancel the process please press the cancel button a few times.   
 
 Progress can be monitored in the Python Console or the Status Message region:
