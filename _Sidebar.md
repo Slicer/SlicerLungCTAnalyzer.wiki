@@ -16,5 +16,8 @@ Use cases
 *   [How to specify ranges](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Ranges)
 *   [Batch processing with Lung CT Segmenter](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Batch-processing-with-Lung-CT-Segmenter
 )
+*   [Batch processing with Lung CT Analyzer](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Batch-Processing-with-Lung-CT-Analyzer
+
+)
 
 [Update](https://github.com/rbumm/SlicerLungCTAnalyzer/wiki/Update)
