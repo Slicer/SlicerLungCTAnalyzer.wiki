@@ -25,7 +25,7 @@ If you need to cancel the process please press the cancel button a few times.
 Progress can be monitored in the Python Console or the Status Message region:
 
 The structure of the input folder should contain one immediate subdirectory for each dataset. 
-In each subdirectory, either a "CT_seg.mrb" file is expected. Input files that are placed into the input folder directly (without subdirectories) will be ignored. 
+In each subdirectory, a "CT_seg.mrb" file is expected. Input files that are placed into the input folder directly (without subdirectories) will be ignored. 
 
 The structure of the input folder will be mirrored in the output folder during processing. 
 
