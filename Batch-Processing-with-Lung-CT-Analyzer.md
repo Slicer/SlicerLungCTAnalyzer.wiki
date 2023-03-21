@@ -7,6 +7,7 @@ Use Lung CT Analyzer's batch processing function for easy sequential lung analys
 * Select the output folder
 * Enable "Testmode" if required
 * Disable "Testmode" if all subfolders of the input directory should be processed (this may take a long time)
+* if "Load images only" is checked, no analysis will be performed and the batch routine will just cycle through the datasets. 
 * Press "Batch process"
 
 ![image](https://user-images.githubusercontent.com/18140094/226587312-6a3596ac-5765-4b32-8d6d-353538ba9918.png)
