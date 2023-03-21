@@ -9,7 +9,7 @@ Use Lung CT Analyzer's batch processing function for easy sequential lung analys
 * Enable "Testmode" if required (only 3 datasets will be analyzed) 
 * Disable "Testmode" if all subfolders of the input directory should be processed (this may take a long time)
 * If "Load input files only" is checked, no analysis will be performed and the batch routine will just cycle through the datasets.
-* If "Use calibrated CT" is checked, batch processing will do the analysis with the calibrated CT dataset, otherwise with the raw input data.  
+* If "Use calibrated CT" is checked, batch processing will do the analysis with the calibrated CT dataset (must be generated during Lung CT Segmenter batch processing), otherwise with the raw input data.  
 * Press "Batch process"
 
 Remarks: 
