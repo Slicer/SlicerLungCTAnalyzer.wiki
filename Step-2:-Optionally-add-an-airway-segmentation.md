@@ -6,4 +6,4 @@ Select the detail level from the drop-down menu.
 
 The airway segmentation can be further fine-tuned by altering the "Airway thresholds". In case of airway leaks: increase the upper threshold. In case of incomplete airways: decrease the upper threshold with care.
 
-The airway segmentation and all changes to its parameters will only be visible after pressing "Apply". Best airway segmentation results are obtained by using high-resolution CTs and a slice thickness of 1 mm. Soft tissue kernels (Br36) work better than lung kernels (Bl57). 
+The airway segmentation and all changes to its parameters will only be visible after pressing "Apply". Best airway segmentation results are obtained by using high-resolution CTs and a slice thickness of 1 mm. CT volumes generated with soft tissue kernels (Br36) work better than lung kernels (Bl57). 
