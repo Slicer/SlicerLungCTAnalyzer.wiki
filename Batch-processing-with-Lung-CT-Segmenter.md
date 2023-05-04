@@ -1,7 +1,7 @@
 Use Lung CT Segmenter's batch processing function for easy sequential lung segmentation with a few mouse clicks and the following workflow:
 
 * Check "use AI" and select an appropriate AI engine
-* Uncheck "Airway segmentation", as it would need manual input
+* Uncheck "Airway segmentation", unless you use TotalSegmentator as the AI engine, because otherwise manual input would be needed
 * Select the input folder
 * Select the output folder
 * Enable "Testmode" if required
