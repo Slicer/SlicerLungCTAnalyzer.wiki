@@ -1,7 +1,7 @@
 Use Lung CT Analyzer's batch processing function for easy sequential lung analysis of pre-segmented lung CT with a few mouse clicks and the following workflow:
 
 * Select appropriate thresholds 
-* Inpout lung volume and input segmentation will be automatically detected and must not be selected.  
+* Input lung volume and input segmentation will be automatically detected and must not be selected.  
 * Check "Region analysis" if required
 * Check "Lobe analysis" if required
 * Select the batch processing input folder
