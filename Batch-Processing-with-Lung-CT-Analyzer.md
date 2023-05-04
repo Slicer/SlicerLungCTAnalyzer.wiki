@@ -36,6 +36,9 @@ In each subdirectory, a "CT_seg.mrb" file is expected. Input files that are plac
 
 The structure of the input folder will be mirrored in the output folder during processing. 
 
+CSV data files will be automatically generated. 
+
 The content of an output subfolder of the output folder could look like this: 
 
+![image](https://user-images.githubusercontent.com/18140094/236215966-e1d3e75d-ecf6-4da4-9aed-013f1f1e0503.png)
 
