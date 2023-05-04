@@ -17,7 +17,7 @@ All CT input files present in the input directory subfolders will be processed o
 * Segmentation results will be saved to the output folder
 * Execution times will be measured.
 
-3D Slicer will be not responsive until the operation has finished.
+3D Slicer will be not responsive until the operation has finished. This may take hours. 
 If you need to cancel the process please press the cancel button a few times.   
  
 ![image](https://user-images.githubusercontent.com/18140094/222673105-2ebbee46-b042-4d69-8793-a87eda6888c0.png)
