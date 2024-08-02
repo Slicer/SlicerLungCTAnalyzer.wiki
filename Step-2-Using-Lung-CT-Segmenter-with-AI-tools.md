@@ -20,10 +20,6 @@ lungmask LTRCLobes_R231: lobe segmentation, fusion
 lungmask R231CovidWeb: right and lung segmentation trained with additional COVID data
 
 Details see [here](https://github.com/JoHof/lungmask). The segmentations will take about 30 s to run. 
- 
-## MONAILabel
-
-In case a MONAILabel segmentation lung server is installed on the same computer and running, this option will establish a connection on http://127.0.0.1:8000/ and inference willö be performed using the currently selected input volume.  
 
 ## TotalSegmentator
 
